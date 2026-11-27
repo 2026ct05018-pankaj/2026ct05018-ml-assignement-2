@@ -1,0 +1,7 @@
+# Runtime artifacts; the training script creates these when run.
+outputs/*
+models/*.joblib
+__pycache__/
+*.py[cod]
+.venv/
+venv/
